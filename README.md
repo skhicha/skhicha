@@ -30,6 +30,10 @@ Building AI agents, multimodal sensory intelligence, RAG pipelines, and full-sta
 <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
 <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+<img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white" />
+<img src="https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
+<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" />
+<img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" />
 <br/>
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
@@ -59,11 +63,20 @@ Building AI agents, multimodal sensory intelligence, RAG pipelines, and full-sta
 <tr>
 <td width="50%" valign="top">
 
+**⚡ [VajraLPR: Forensic & Motion-Deblur ALPR](https://github.com/skhicha/easemyai/tree/main/vajralpr)** &nbsp;·&nbsp; [📂 easemyai](https://github.com/skhicha/easemyai)  
+Diagnostic-gated dual-lane ALPR and SWGDE v2.0 forensic clarification platform for severely motion-blurred Indian CMVR &amp; international license plates: 6-group physics diagnostic router across an 11-state blur taxonomy (`P0`–`P10`), zero-ML Lane A linear-light physics inversion (pure field separation, 2-frame 3DNR IIR inverse, ECC planar shift-and-add, Log-Polar radial &amp; RL-TV deconvolution) with SHA-256 `.vajra.json` &amp; LSU-segregated 2-page PDF exhibits, Lane B Factorized Temporal `fast-plate-ocr` + CMVR FSA CTC beam decoder, 6-stage linear-light synthetic engine, and React/TS forensic workbench. Verified to convergence — 21/21 backend tests, 11/11 diagnostic routing accuracy, clean ruff/mypy/Vitest, and full Playwright click-through with 0 console errors.  
+`Python 3.12` `OpenCV` `SciPy` `ONNX Runtime` `PyAV/FFmpeg` `FastAPI` `React 19` `Playwright`
+
+</td>
+<td width="50%" valign="top">
+
 **🌊 [SonaVault: Acoustic Intelligence](https://github.com/skhicha/multimodal-ai/tree/main/SonaVault)** &nbsp;·&nbsp; [📂 multimodal-ai](https://github.com/skhicha/multimodal-ai)  
 Sovereign multilingual acoustic & bioacoustic platform on NVIDIA DGX Spark GB10 (128GB unified LPDDR5X memory): 7-stage resumable ingestion DAG, Whisper v3 Turbo ASR, pyannote diarization, AST tagging, CLAP embeddings, Qdrant hybrid RRF search (`k=60`), vLLM Qwen3-30B NVFP4 streaming briefings with cited grounding, Host Memory Watchdog daemon, and 9-feature React/TS SPA. Verified end-to-end on real GB10 hardware — 121/121 tests, clean static analysis, and a full Playwright click-through with zero console errors.  
 `vLLM` `Qdrant RRF` `NVIDIA GB10` `FastAPI` `React 18` `DeepEval` `Playwright`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **📸 [MemoryLens AI](https://github.com/skhicha/multimodal-ai/tree/main/memorylens-ai-vault)** &nbsp;·&nbsp; [📂 multimodal-ai](https://github.com/skhicha/multimodal-ai)  
@@ -71,8 +84,6 @@ Full-stack personal media vault: face detection, speech transcription, BLIP visu
 `FastAPI` `React/TS` `SQLite+FTS5` `RBAC` `OpenCV` `Whisper`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **🤖 [LLM-Powered Document Q&A (RAG)](https://github.com/skhicha/ds-portfolio/tree/main/02_RAG_QA_Tool)**  
@@ -80,6 +91,8 @@ Retrieval-Augmented Generation pipeline using LangChain + OpenAI/Gemini APIs for
 `Python` `LangChain` `Streamlit`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **🔧 [LoRA Fine-Tuning Pipeline](https://github.com/skhicha/ds-portfolio/tree/main/05_lora_document_extraction)**  
@@ -87,8 +100,6 @@ Parameter-efficient fine-tuning of an open-weight LLM for structured document ex
 `PyTorch` `PEFT` `Transformers`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **🏦 [Loan Risk & ECL Dashboard](https://github.com/skhicha/ds-portfolio/tree/main/07_loan_risk_ecl_dashboard)**  
@@ -96,6 +107,8 @@ Credit risk analytics: delinquency buckets, roll-rate matrices, and Expected Cre
 `Python` `SQL` `Scikit-learn`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **💊 [Pharma Customer Segmentation](https://github.com/skhicha/ds-portfolio/tree/main/10_pharma_customer_segmentation)**  
@@ -103,8 +116,6 @@ K-Means + PCA segmentation on physician prescription data with a decile-based ta
 `Python` `Scikit-learn` `PCA`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **📈 [Marketing Mix Modeling](https://github.com/skhicha/ds-portfolio/tree/main/08_marketing_mix_modeling)**  
@@ -112,6 +123,8 @@ Ridge-regression MMM with adstock/saturation transforms and a live budget scenar
 `Python` `Statsmodels` `Streamlit`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **📋 [TaskFlow](https://github.com/skhicha/taskflow)**  
@@ -119,8 +132,6 @@ Full-stack project management platform: repository-pattern FastAPI backend, JWT 
 `React` `FastAPI` `PostgreSQL` `Docker`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **🧮 [DSA Visualizers](https://github.com/skhicha/dsa-visualizers)**  
@@ -128,12 +139,16 @@ From-scratch graph algorithms (BFS/DFS/Dijkstra/Union-Find) and an interactive A
 `Python` `NetworkX` `Pygame`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **🛡️ [GuardianPod](https://github.com/skhicha/apps/tree/main/guardianpod)**  
 IoT child-safety Flutter app with BLE/ESP32 integration, real-time GPS tracking, and geofence alerts.  
 `Flutter` `Firebase` `BLE`
 
+</td>
+<td width="50%" valign="top">
 </td>
 </tr>
 </table>
